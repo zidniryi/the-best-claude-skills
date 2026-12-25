@@ -10,13 +10,14 @@ PAGE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Best Claude Skills</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
 :root { color-scheme: dark; --bg: #12141c; --card: #1a1d28; --line: #2b3040; --muted: #9aa3b8; --accent: #22c3a6; --accent2: #7c5cff; }
 * { box-sizing: border-box; }
 body { font: 16px/1.5 system-ui, "Segoe UI", sans-serif; margin: 0; background: radial-gradient(900px 420px at 15% -10%, #2a2160 0, transparent 70%), radial-gradient(700px 380px at 100% 0, #0f4a42 0, transparent 70%), var(--bg); color: #ffffff; min-height: 100vh; }
 main { max-width: 1120px; margin: 0 auto; padding: 40px 20px; }
-h1 { margin: 0; font-size: clamp(34px, 6vw, 62px); line-height: 1.05; letter-spacing: -.03em; }
-h1 span { background: linear-gradient(90deg, var(--accent2), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h1 { margin: 0; }
+h1 img { display: block; max-width: 100%; height: auto; margin-left: -20px; }
 .lead { color: var(--muted); font-size: 18px; margin: 12px 0 24px; }
 input { font: inherit; width: 100%; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--line); background: #0e1017; color: inherit; }
 input:focus { outline: 2px solid var(--accent2); }
@@ -38,7 +39,7 @@ li p { margin: 8px 0 0; font-size: 14px; color: #cbd1e0; }
 </head>
 <body>
 <main>
-<h1>The Best<br><span>Claude Skills</span></h1>
+<h1><img src="logo.svg" width="570" height="200" alt="The Best Claude Skills: practical skills for real work"></h1>
 <p class="lead">__TOTAL__ skills in __NCAT__ categories. Say what you need, find the skill.</p>
 <a class="star" href="https://github.com/zidniryi/the-best-claude-skills">★ Star on GitHub <b id="stars" hidden></b></a>
 <input id="q" type="search" placeholder="Try: wordpress slow" aria-label="Search skills">
@@ -117,6 +118,13 @@ def main():
         skills.append({"n": d.name, "c": d.parent.name, "t": title, "d": f"{summary} For when someone {trigger}" if trigger else summary})
     labels = {k: f"{v[0]} {v[1]}" for k, v in CATEGORIES.items()}
     page = PAGE.replace("__DATA__", embed(skills)).replace("__CATEGORIES__", embed(labels)).replace("__TOTAL__", str(len(skills))).replace("__NCAT__", str(len(labels)))
+    logo = read(ROOT / "assets" / "logo.svg")
+    (ROOT / "docs" / "logo.svg").write_text(logo, encoding="utf-8", newline="\n")
+    # Tab icon: the card stack from the logo, without the wording.
+    defs = logo[logo.index("<defs>"):logo.index("</defs>") + len("</defs>")]
+    mark = logo[logo.index('<rect x="24"'):logo.index("</g>")]
+    icon = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 128 136">\n  {defs}\n  {mark}</svg>\n'
+    (ROOT / "docs" / "icon.svg").write_text(icon, encoding="utf-8", newline="\n")
     (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8", newline="\n")
     print(f"site: {len(skills)} skills")
 
