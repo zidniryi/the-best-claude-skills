@@ -109,3 +109,20 @@ The earlier tasks were ones the model already did well. This round used short, o
 **Read this with care:** the checklists were written from what these skills ask for, so they show that the model follows a loaded skill, not that the answers are better in every way. Three runs on one small model is a small sample.
 
 The date and time skill never loaded. Its description now mentions writing code or SQL with dates. It then loaded 3 of 3 times on the same request and 3 of 3 on a new one. Its scores were not measured again.
+
+## Seventh round: every category installed
+
+All 20 category plugins (313 skills) were loaded together, with the user's own settings and MCP servers excluded. Claude Code warned that the skill list was 78,803 characters against a budget of 30,000, so **descriptions are truncated** at this size.
+
+40 plain requests (two per category, none naming a skill) and 6 unrelated ones, one run each. The expected skill was written down before the run. Each miss was run again with only that skill's category installed.
+
+| Model | Expected skill loaded, all installed | Unrelated requests that loaded nothing | Misses rerun with one category |
+|---|---|---|---|
+| `haiku` | 22/40 | 6/6 | 18/18 loaded |
+| `sonnet` | 39/40 | 6/6 | 0/1 loaded |
+
+On the smaller model, crowding is the problem: all 18 misses loaded the right skill once only its category was installed. The single `sonnet` miss ("I accidentally committed an API key to our repo") loaded incident response instead of secrets management, both times, which is a defensible choice.
+
+**Advice:** install the categories you need, not all of them.
+
+**Limits:** one run per cell, 40 of 313 skills, requests written by the author of the collection. The test checks only which skill loaded, not the quality of the answer. To repeat it: `python evals/triggering/run.py` (Python 3.9+).

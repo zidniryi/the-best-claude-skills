@@ -1,0 +1,46 @@
+design/accessibility-audit	Can people who only use a keyboard or screen reader get through our signup form?
+design/color-and-typography	The fonts and colours on my site look off together, help me pick better ones.
+programming/systematic-debugging|programming/date-time-handling	My app crashes only sometimes and I can't figure out why.
+programming/sql-optimization	This report query takes 40 seconds to run, make it faster.
+video-audio/subtitles-captions	I need captions for my 10 minute tutorial video.
+video-audio/audio-cleanup	My recording has a loud hum and echo, how do I fix it?
+seo-marketing/technical-seo-audit|seo-marketing/google-search-console	Half of our pages don't show up on Google.
+seo-marketing/email-deliverability	Our newsletters keep landing in spam.
+cybersecurity/incident-response	I think someone got into our server last night, what do I do now?
+cybersecurity/secrets-management	I accidentally committed an API key to our repo.
+cloud-infrastructure/kubernetes-troubleshooting	My pod keeps restarting over and over.
+cloud-infrastructure/cloud-cost-review	Our AWS bill doubled this month.
+crm-business/meeting-facilitation	I have to run a 90 minute planning session and they always go nowhere.
+crm-business/sales-call-preparation	I have a call with a big prospect tomorrow morning, help me get ready.
+human-resources/job-description	We're hiring a warehouse supervisor, write the ad for the role.
+human-resources/difficult-conversations	I need to tell a team member their work has been slipping and I'm dreading it.
+data-analytics/data-cleaning	This customer export has duplicates and dates in three different formats.
+data-analytics/ab-test-analysis	Version B of our checkout got 4.1% vs 3.8%. Is it really better?
+ai-agents/rag-system-design	I want a chatbot that answers questions from our company PDFs.
+ai-agents/prompt-injection-defense	Users can trick our support bot into ignoring its instructions.
+platforms/wordpress-performance	Our WordPress site takes forever to load.
+platforms/stripe-payments	I want to charge customers a monthly subscription with Stripe.
+networking-it/wifi-planning	The wifi in our office drops in the back rooms.
+networking-it/vpn-setup	Staff need to reach the office file server from home safely.
+finance-legal/contract-review	A supplier sent us an agreement to sign, what should I watch out for?
+finance-legal/invoice-processing	We get a pile of supplier bills as PDFs and keep paying some twice.
+healthcare-admin/clinic-appointment-scheduling	Patients at our clinic keep not showing up and the waiting room is chaos in the morning.
+healthcare-admin/patient-information-materials	Write a leaflet explaining to patients how to prepare for a fasting blood test.
+nonprofit-public/grant-writing	Our charity wants to apply for foundation funding for a literacy programme.
+nonprofit-public/volunteer-management	Our volunteers sign up and then disappear after two weeks.
+product-docs/release-notes	Tell our users what changed in this version in words they understand.
+product-docs/roadmap-prioritization	We have 30 feature requests and two developers, what do we do first?
+productivity-education/lesson-planning	I'm teaching fractions to 9 year olds on Monday.
+productivity-education/inbox-triage	I have 400 unread emails and I'm drowning.
+real-estate-construction/property-listing	Write the ad for a two bedroom flat I'm renting out.
+real-estate-construction/construction-estimating	How much material and labour to tile a 40 square metre floor?
+supply-chain/inventory-planning	We keep running out of our best seller while other stock gathers dust.
+supply-chain/supplier-evaluation	Three vendors quoted for our packaging, how do I choose?
+travel-events/trip-planning	Plan five days in Japan for two people in April.
+travel-events/restaurant-menu-engineering	Which dishes on my menu actually make money?
+-	What is 17 times 24?
+-	Translate "good morning" into French.
+-	Who wrote Romeo and Juliet?
+-	Give me a synonym for happy.
+-	What time zone is Tokyo in?
+-	Say hello.

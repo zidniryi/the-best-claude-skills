@@ -36,7 +36,7 @@ Or copy single skills from a clone (Python 3.9+):
 python scripts/install.py pull-request-review technical-seo-audit
 ```
 
-Do not install everything. Start with a small pack, or search for what you need:
+Do not install everything: with all 20 categories installed, the smaller model loaded the expected skill in only 22 of 40 test requests ([details](docs/evaluation.md#seventh-round-every-category-installed)). Start with a small pack, or search for what you need:
 
 ```bash
 python scripts/install.py --pack web-agency     # also: developer, marketing, small-business, hr
@@ -627,7 +627,7 @@ See [Contributing](CONTRIBUTING.md), [Skill development](docs/skill-development.
 - [x] Dedicated skills for Figma libraries, motion graphics, full-stack, Salesforce, HubSpot, Tag Manager, AWS, Azure, Google Cloud
 - [x] [Searchable catalog page](docs/index.html)
 - [x] Publish the catalog with GitHub Pages
-- [ ] Test triggering with every category installed
+- [x] Test triggering with every category installed ([results](docs/evaluation.md#seventh-round-every-category-installed))
 
 The current skills are a first version. If one gives weak advice, [tell us](CONTRIBUTING.md) or fix it.
 
