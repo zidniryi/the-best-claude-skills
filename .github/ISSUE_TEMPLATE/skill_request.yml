@@ -1,0 +1,21 @@
+name: Skill request
+description: Suggest a new skill
+labels: ["skill-request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed skill name
+      placeholder: lowercase-with-hyphens
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What real task should it help with?
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: What does a good result look like?
