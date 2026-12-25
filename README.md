@@ -43,7 +43,7 @@ python scripts/install.py --pack web-agency     # also: developer, marketing, sm
 python scripts/install.py --search wordpress slow
 ```
 
-You can also browse the [searchable catalog](docs/index.html) (open the file from a clone, or publish `docs/` with GitHub Pages).
+You can also browse the [searchable catalog](https://zidniryi.space/the-best-claude-skills/) online, or open [`docs/index.html`](docs/index.html) from a clone.
 
 Then just ask:
 
@@ -626,7 +626,7 @@ See [Contributing](CONTRIBUTING.md), [Skill development](docs/skill-development.
 - [x] More references and examples for popular skills
 - [x] Dedicated skills for Figma libraries, motion graphics, full-stack, Salesforce, HubSpot, Tag Manager, AWS, Azure, Google Cloud
 - [x] [Searchable catalog page](docs/index.html)
-- [ ] Publish the catalog with GitHub Pages
+- [x] Publish the catalog with GitHub Pages
 - [ ] Test triggering with every category installed
 
 The current skills are a first version. If one gives weak advice, [tell us](CONTRIBUTING.md) or fix it.

@@ -49,7 +49,9 @@ const q = document.getElementById("q"), chips = document.getElementById("chips")
 let category = "";
 const list = document.getElementById("list"), count = document.getElementById("count");
 const owner = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "";
-const base = owner ? `https://github.com/${owner}/${location.pathname.split("/")[1]}/blob/main/` : "../";
+// Opened from a clone: link to local files. Served on a custom domain: link to GitHub.
+const repo = owner ? `${owner}/${location.pathname.split("/")[1]}` : "zidniryi/the-best-claude-skills";
+const base = location.protocol === "file:" ? "../" : `https://github.com/${repo}/blob/main/`;
 const el = (tag, text, cls) => Object.assign(document.createElement(tag), { textContent: text, className: cls || "" });
 function render() {
   const words = q.value.toLowerCase().split(/\\s+/).filter(Boolean);
