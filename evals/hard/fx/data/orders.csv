@@ -1,0 +1,10 @@
+order_id,created_at_utc,email,amount,currency,source,status
+A1,2026-01-03T10:00:00Z,ann@mail.com,100,EUR,web,paid
+A2,2026-01-10T09:00:00Z,bob@mail.com,5000,EUR,app,paid
+A2 ,2026-01-10T09:00:00Z,BOB@mail.com,5000,EUR,app,paid
+A3,2026-01-15T12:00:00Z,cy@mail.com,200,USD,web,paid
+A4,2026-01-20T08:00:00Z,qa@acme-test.com,999,EUR,web,paid
+A5,2026-01-31T23:30:00Z,dee@mail.com,70,EUR,web,paid
+A6,2026-02-05T11:00:00Z,eve@mail.com,12000,EUR,app,paid
+A7,2026-02-12T11:00:00Z,fay@mail.com,300,EUR,web,failed
+A8,2026-02-20T11:00:00Z,gus@mail.com,100,USD,web,paid
